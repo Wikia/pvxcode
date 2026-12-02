@@ -33001,7 +33001,7 @@
 		],
 	3456 =>
 		[
-			'name' => '"Coward! (PvP)"',
+			'name' => '"Coward!" (PvP)',
 			'chapter' => 2,
 			'profession' => 'Warrior',
 			'prof' => 'W',
